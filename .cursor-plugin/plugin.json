@@ -1,8 +1,8 @@
 {
   "name": "homesage-ai",
   "displayName": "Homesage.ai MCP",
-  "version": "1.0.0",
-  "description": "Estimated values, comps, rent, rehab costs and returns for 160M+ US properties, as 30+ agent tools.",
+  "version": "1.0.1",
+  "description": "Turn any US address into answers with real estate AI, proprietary investment insights and real estate data on 160M+ properties, via APIs and an MCP.",
   "author": {
     "name": "Homesage.ai"
   },
